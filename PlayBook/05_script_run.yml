@@ -1,0 +1,9 @@
+---
+- name: Run A Script
+  hosts: all
+
+
+  tasks:
+  - name: Run A Script
+  shell:
+    path: 

@@ -1,0 +1,9 @@
+---
+- name: chnage the file permissions 
+  hosts: all
+
+  tasks:
+  - name: chnage permissions
+    file:
+      path: /root/tmp/myfile.txt
+      mode: u=r,g=rw,o=rwx

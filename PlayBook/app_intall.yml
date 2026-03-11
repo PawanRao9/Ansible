@@ -1,0 +1,18 @@
+---
+- name: Install and Start the Service
+  hosts: localhost
+
+  tasks:
+  - name: Installing nginx  # description of the task
+    apt:
+      name: nginx  # name of the package
+      state: present # to make sure the nginx is present
+
+  - name: Starting the nginx
+    service: 
+      name: nginx
+      state: started
+      enabled: true
+
+
+

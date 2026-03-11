@@ -1,0 +1,16 @@
+---
+- name: Copy Files To The Remote 
+  hosts: all
+
+
+  tasks:
+  - name: copy files
+    # Ansible Copy Module :-
+    copy:
+      src: /root/myfile.txt
+      dest: /tmp/
+      owner: paul
+      group: paul
+      mode: 0777  # this defines the permissions
+      backup: true  # this will persist the data in the file 
+

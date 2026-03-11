@@ -1,0 +1,27 @@
+---
+- name: file Module
+  hosts: all
+
+
+  tasks:
+  - name: file module
+    # Ansible File Module
+    file:
+      path: /temp/newfile.txt
+      state: touch  # this will create the file in the path location. use "absent" to delete a file 
+
+      owner: paul
+      group: paul
+      mode: u=rwx,g=rw,o=r # in this way also u can provide the permissions to the files for the remote server 
+
+  tasks:
+  - name: creating a directory
+    file:
+      path: /tmp/myfolder
+      state: directory  # to delete a dir we also need to write "absent" 
+
+      owner: paul
+      group: paul
+
+ 
+
